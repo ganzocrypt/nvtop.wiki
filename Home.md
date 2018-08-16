@@ -2,8 +2,10 @@ This fork of nvtop is modified to provide more information for anyone mining wit
 
 Some modification includes color scheme and total power consumption for the total number of nVidia video cards.
 
-If the temperature is 10 degrees less that the temperature set, the temperature text color is **orange**.
-If the temperature is above the Fan % speed the temperature text color becomes **red**.
+**Temperature**
+* If the temperature is **10 C** degrees less that the temperature set, the temperature text color is **orange**.
+* If the temperature is above the Fan **%** speed the temperature text color becomes **red**.
 
-The power information is as follow:
-**Power consumption** / **Power set my overclocking** / **Total power consumption from video cards**
+**Power**:
+* **Power consumption** / **Power set my overclocking** / **Total power consumption from video cards**
+
