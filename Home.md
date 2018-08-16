@@ -7,5 +7,5 @@ Some modification includes color scheme and total power consumption for the tota
 * If the temperature is above the Fan **%** speed the temperature text color becomes **red**.
 
 **Power**:
-* **Power consumption** / **Power set my overclocking** / **Total power consumption from video cards**
+* **Power consumption** / **Power set by overclocking** / **Total power consumption from video cards**
 
