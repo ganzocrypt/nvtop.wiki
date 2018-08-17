@@ -13,4 +13,5 @@ Some modification includes color scheme and total power consumption for the tota
 2. **Power set by overclocking** / 
 3. **Max power handled by card** /
 4. **Total power consumption from video cards**
+5. **@ Power percentage % set from OverClocking vs. Max default boot Power**
 
