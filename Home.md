@@ -2,11 +2,9 @@ This fork of nvtop is modified to provide more information for anyone mining wit
 
 Some modification includes color scheme and total power consumption for the total number of nVidia video cards.
 
-**GPU**: GPU core clock
-* GPU core clock Mhz
+**GPU**: GPU core clock Mhz
 
-**MEM**: GPU Memory clock
-* GPU memory clock Mhz
+**MEM**: GPU Memory clock Mhz
 
 **TEMP**: Temperature
 * If the temperature is **10 C** degrees less that the temperature set, the temperature text color is **orange**.
