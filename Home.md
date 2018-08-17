@@ -1,6 +1,6 @@
 This fork of nvtop is modified to provide more information for anyone mining with nVidia cards.
 
-Some modification includes color scheme and total power consumption for the total number of nVidia video cards.
+Some modification includes color scheme, total power consumption for the total number of nVidia video cards and other overclocking parameters.
 
 **GPU**: GPU core clock Mhz
 
