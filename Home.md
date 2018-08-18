@@ -2,9 +2,13 @@ This fork of nvtop is modified to provide more information for anyone mining wit
 
 Some modification includes color scheme, total power consumption for the total number of nVidia video cards and other overclocking parameters.
 
-**GPU**: GPU core clock Mhz
+** Device **: shows the nVidia GPU device
 
-**MEM**: GPU Memory clock Mhz
+** PCIe **: show PCIe information, GEN, TX, RX
+
+**GPU**: GPU core clock in Mhz
+
+**MEM**: GPU Memory clock in Mhz
 
 **TEMP**: Temperature
 * If the temperature is **10 C** degrees less that the temperature set, the temperature text color is **orange**.
@@ -17,7 +21,7 @@ Some modification includes color scheme, total power consumption for the total n
 2. **Power set by overclocking** / 
 3. **Max power handled by card** /
 4. **Total power consumption from video cards**
-5. **@ Power percentage % set from OverClocking vs. Max default boot Power**
+5. **@ Power percentage % set from OverClocking vs. Max default boot GPU Power**
 
 **GPU-Util[ ]**: GPU core clock
 * GPU core clock % utilization of the set Mhz
