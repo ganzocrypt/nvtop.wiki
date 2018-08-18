@@ -2,9 +2,9 @@ This fork of nvtop is modified to provide more information for anyone mining wit
 
 Some modification includes color scheme, total power consumption for the total number of nVidia video cards and other overclocking parameters.
 
-** Device **: shows the nVidia GPU device
+**Device**: shows the nVidia GPU device
 
-** PCIe **: show PCIe information, GEN, TX, RX
+**PCIe**: show PCIe information, GEN, TX, RX
 
 **GPU**: GPU core clock in Mhz
 
