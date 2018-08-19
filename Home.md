@@ -21,7 +21,7 @@ Some modification includes color scheme, total power consumption for the total n
 2. **Power set by overclocking** / 
 3. **Max power handled by card** /
 4. **Total power consumption from video cards**
-5. **@ Power percentage % set from OverClocking vs. Max default boot GPU Power**
+5. **@ Power draw % / Power percentage % set from OverClocking vs. Max default boot GPU Power**
 
 **GPU-Util[ ]**: GPU core clock
 * GPU core clock % utilization of the set Mhz
