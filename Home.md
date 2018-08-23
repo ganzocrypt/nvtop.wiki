@@ -6,9 +6,13 @@ Some modification includes color scheme, total power consumption for the total n
 
 **PCIe**: show PCIe information, GEN, TX, RX
 
-**GPU**: GPU core clock in Mhz
+**GPU**: GPU Core clock in Mhz / GPU Max Core clock in Mhz
+* If the GPU Core clock is between 200 and 100 less than Max Core clock the text becomes yellow
+* If the GPU Core clock is 100 less and above than Max Core clock the text becomes red
 
-**MEM**: GPU Memory clock in Mhz
+**MEM**: GPU Memory clock in Mhz / GPU Max Memory clock in Mhz
+* If the GPU Memory clock is between 200 and 100 less than Max Memory clock the text becomes yellow
+* If the GPU Memory clock is 100 less and above than Max Memory clock the text becomes red
 
 **TEMP**: Temperature
 * If the temperature is **10 C** degrees less that the temperature set, the temperature text color is **orange**.
