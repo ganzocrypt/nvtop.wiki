@@ -31,4 +31,4 @@ Some modification includes color scheme, total power consumption for the total n
 * GPU core clock % utilization of the set Mhz
 
 **MEM-Util[ ]**: GPU Memory clock
-* GPU memory clock utilization GByte/GByte of the set Mhz
+* GPU memory clock utilization GByte/GByte
